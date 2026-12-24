@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT WEBSITE</title>
+    <link rel="stylesheet" href="/src/assets/styles/scss/landing.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header class="header">
+        <button class="header__burger">
+            <img src="assets/icons/menu.webp" alt="Меню">
+        </button>
+
+        <a href="#" class="header__logo">
+            <img src="assets/icons/it-website.png" alt="IT WEBSITE">
+        </a>
+
+        <nav class="header__nav">
+            <ul class="nav-list">
+                <li class="nav-list__item"><a href="#services">Услуги</a></li>
+                <li class="nav-list__item"><a href="#media">Медиа</a></li>
+                <li class="nav-list__item"><a href="#cases">Кейсы</a></li>
+                <li class="nav-list__item"><a href="#faq">FAQ</a></li>
+                <li class="nav-list__item"><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+
+        <div class="header__contacts">
+            <a href="tel:+79991234567" class="contact-item contact-phone">
+                <img src="assets/icons/phone.png" alt="Телефон" class="contact-icon">
+                <span>+7 (999) 123-45-67</span>
+            </a>
+            <a href="tel:+79997654321" class="contact-item contact-phone">
+                <span>+7 (999) 765-43-21</span>
+            </a>
+            <a href="mailto:iurosadchuk@gmail.com" class="contact-item contact-email">
+                <img src="assets/icons/mail.png" alt="Почта" class="contact-icon">
+                <span>iurosadchuk@gmail.com</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="hero">
+            <div class="hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        Разработка <span class="text-blue">мобильных приложений</span> и <span class="text-blue">веб-сервисов</span> любой сложности
+                    </h1>
+                    <p class="hero__text">Мы создаем мобильные приложения для iOS и Android, которые переносят ваш бизнес в смартфоны ваших клиентов.</p>
+
+                    <div class="hero__form-wrapper">
+                        <h3 class="form-title">Оставьте контакты, и мы перезвоним вам в течение 30 минут</h3>
+                        <form action="#" class="contact-form">
+                            <div class="form-group">
+                                <label for="hero-phone">Номер телефона</label>
+                                <input type="tel" id="hero-phone" name="phone" placeholder="+7 (999) 123-45-67">
+                            </div>
+                            <div class="form-group">
+                                <label for="hero-name">Ваше имя</label>
+                                <input type="text" id="hero-name" name="name" placeholder="Юрий Осадчук">
+                            </div>
+                            <button type="submit" class="btn btn-primary">Получить консультацию</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="hero__phones">
+                    <div class="hero__phones-col">
+                        <div class="hero__phones-track track-up">
+                            <div class="track-group">
+                                <img src="assets/img/screenshot1.jpg" class="phone" alt="">
+                                <img src="assets/img/screenshot3.jpg" class="phone" alt="">
+                                <img src="assets/img/screenshot5.jpg" class="phone" alt="">
+                            </div>
+                            <div class="track-group">
+                                <img src="assets/img/screenshot1.jpg" class="phone" alt="">
+                                <img src="assets/img/screenshot3.jpg" class="phone" alt="">
+                                <img src="assets/img/screenshot5.jpg" class="phone" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero__phones-col">
+                        <div class="hero__phones-track track-down">
+                            <div class="track-group">
+                                <img src="assets/img/screenshot2.jpg" class="phone" alt="">
+                                <img src="assets/img/screenshot4.jpg" class="phone" alt="">
+                                <img src="assets/img/screenshot6.jpg" class="phone" alt="">
+                            </div>
+                            <div class="track-group">
+                                <img src="assets/img/screenshot2.jpg" class="phone" alt="">
+                                <img src="assets/img/screenshot4.jpg" class="phone" alt="">
+                                <img src="assets/img/screenshot6.jpg" class="phone" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--  УСЛУГИ  -->
+        <section class="services" id="services">
+            <div class="services__info">
+                <h2 class="section-title">Полный цикл разработки</h2>
+                <p class="section-subtitle">Используем проверенные технологии</p>
+
+                <div class="services__categories">
+                    <article class="services__category">
+                        <h3>Web</h3>
+                        <p class="services-text">
+                            PHP <span>/</span> JavaScript <span>/</span> Node.JS <span>/</span> Web Socket <span>/</span> Socket.io <span>/</span> Vue.js <span>/</span>
+                            Nuxt <span>/</span> MySQL <span>/</span> Laravel <span>/</span> GO lang <span>/</span> Python
+                        </p>
+                    </article>
+
+                    <article class="services__category">
+                        <h3>Mobile</h3>
+                        <p class="services-text">
+                            Swift <span>/</span> Kotlin <span>/</span> Alamofire <span>/</span> Firebase <span>/</span> CoreData <span>/</span> Room <span>/</span> Realm <span>/</span>
+                            Coroutine <span>/</span> RxJava <span>/</span> RxSwift <span>/</span> Unit Test <span>/</span> Navigation
+                        </p>
+                    </article>
+                </div>
+            </div>
+
+            <div class="services__links">
+                <ul class="services-nav">
+                    <li><a href="#">iOS разработка</a></li>
+                    <li><a href="#">Android разработка</a></li>
+                    <li><a href="#">Веб-разработка</a></li>
+                    <li><a href="#">UI/UX дизайн</a></li>
+                    <li><a href="#">Тестирование</a></li>
+                    <li><a href="#">Запуск проекта</a></li>
+                    <li><a href="#">IT-консалтинг</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <!--  ОТРАСЛИ  -->
+        <section class="industries">
+            <div class="industries__container">
+                <h2 class="section-title">
+                    Разработали более <span class="text-blue">100</span> проектов в <span class="text-blue">15</span> отраслях
+                </h2>
+
+                <ul class="industries__list">
+                    <li class="industry-item"><span class="industry-icon"><img src="assets/icons/otrasli/social-media.png" alt=""></span><span>Социальные сети</span></li>
+                    <li class="industry-item"><span class="industry-icon"><img src="assets/icons/otrasli/fitness.png" alt=""></span><span>Фитнес и спорт</span></li>
+                    <li class="industry-item"><span class="industry-icon"><img src="assets/icons/otrasli/bank.png" alt=""></span><span>Банки</span></li>
+                    <li class="industry-item"><span class="industry-icon"><img src="assets/icons/otrasli/construction.png" alt=""></span><span>Строительство</span></li>
+                    <li class="industry-item"><span class="industry-icon"><img src="assets/icons/otrasli/game.png" alt=""></span><span>Игровые проекты</span></li>
+                    <li class="industry-item"><span class="industry-icon"><img src="assets/icons/otrasli/education.png" alt=""></span><span>Образование</span></li>
+                    <li class="industry-item"><span class="industry-icon"><img src="assets/icons/otrasli/auto.png" alt=""></span><span>Авто и транспорт</span></li>
+                    <li class="industry-item"><span class="industry-icon"><img src="assets/icons/otrasli/medicine.png" alt=""></span><span>Медицина и здоровье</span></li>
+                    <li class="industry-item"><span class="industry-icon"><img src="assets/icons/otrasli/restaurants.png" alt=""></span><span>Рестораны, доставка еды</span></li>
+                    <li class="industry-item"><span class="industry-icon"><img src="assets/icons/otrasli/marketplaces.png" alt=""></span><span>Маркетплейсы</span></li>
+                    <li class="industry-item"><span class="industry-icon"><img src="assets/icons/otrasli/ar.png" alt=""></span><span>AR-технологии</span></li>
+                    <li class="industry-item"><span class="industry-icon"><img src="assets/icons/otrasli/tv.png" alt=""></span><span>Сериалы и медиа</span></li>
+                    <li class="industry-item"><span class="industry-icon"><img src="assets/icons/otrasli/startups.png" alt=""></span><span>Стартапы</span></li>
+                    <li class="industry-item"><span class="industry-icon"><img src="assets/icons/otrasli/religion.png" alt=""></span><span>Культура</span></li>
+                    <li class="industry-item"><span class="industry-icon"><img src="assets/icons/otrasli/courses.png" alt=""></span><span>Онлайн-курсы</span></li>
+                </ul>
+            </div>
+        </section>
+        <!--  КЕЙСЫ  -->
+        <section class="cases" id="cases">
+            <div class="cases__container">
+                <div class="cases__header">
+                    <h2 class="section-title">Проекты, которыми мы гордимся</h2>
+                    <p class="section-subtitle">Наша компания по разработке ПО искренне гордится прекрасными клиентами, с которыми мы работали. Мы ценим долгосрочное партнерство.</p>
+                </div>
+
+                <div class="cases__layout">
+                    <nav class="cases__tabs">
+                        <ul class="tabs-list">
+                            <li class="tab-item tab-item--active">I-teka</li>
+                            <li class="tab-item">Dauletten</li>
+                            <li class="tab-item">Guru Bosch</li>
+                            <li class="tab-item">Santo</li>
+                            <li class="tab-item">Home Credit Bank</li>
+                            <li class="tab-item">BI Partners</li>
+                            <li class="tab-item">Europharma</li>
+                        </ul>
+                    </nav>
+
+                    <div class="cases__action">
+                        <a href="#" class="btn btn-primary">Смотреть еще 100 проектов</a>
+                    </div>
+
+                    <h3 class="case-card__title">I-teka</h3>
+                    <p class="case-card__desc">Приложение предназначено для поиска лекарств по наличию в аптеках городов. Во время карантина сервис помог множеству людей, что придает проекту особую ценность.</p>
+
+                    <div class="case-card__details">
+                        <p class="case-card__services">Бизнес-аналитика <span>/</span> iOS <span>/</span> Android <span>/</span> QA <span>/</span> UI/UX Дизайн</p>
+
+                        <ul class="case-card__features">
+                            <li>
+                                <img src="assets/icons/cases/kz.png" alt="Флаг" class="feature-icon">
+                                <span>Казахстан</span>
+                            </li>
+                            <li>
+                                <img src="assets/icons/cases/med.png" alt="Медицина" class="feature-icon">
+                                <span>Медицина</span>
+                            </li>
+                        </ul>
+
+                        <div class="case-card__stats">
+                            <div class="stat">
+                                <span class="stat__number">400%</span>
+                                <span class="stat__label">Рост приложения</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat__number">+ 200 000</span>
+                                <span class="stat__label">Активных пользователей</span>
+                            </div>
+                        </div>
+
+                        <div class="case-card__links">
+                            <a href="#" class="store-btn">
+                                <img src="assets/icons/cases/appstore.png" alt="Загрузить в App Store">
+                            </a>
+                            <a href="#" class="store-btn">
+                                <img src="assets/icons/cases/googleplay.png" alt="Доступно в Google Play">
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="case-card__image">
+                        <img src="assets/icons/cases/i-teka.png" alt="Интерфейс приложения I-teka">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--  ОБСУДИТЬ ПРОЕКТ  -->
+        <section class="discuss">
+            <div class="discuss__container">
+                <div class="discuss__text">
+                    <h2 class="discuss__title">Давайте обсудим<br>ваш проект</h2>
+                    <p class="discuss__desc">Расскажем, как создать эффективное приложение, рассчитаем его стоимость и сроки разработки</p>
+                </div>
+
+                <div class="discuss__form-wrapper">
+                    <form action="#" class="contact-form">
+                        <div class="form-group">
+                            <label for="discuss-phone">Номер телефона</label>
+                            <input type="tel" id="discuss-phone" name="phone" placeholder="+7 (999) 123-45-67">
+                        </div>
+                        <div class="form-group">
+                            <label for="discuss-name">Ваше имя</label>
+                            <input type="text" id="discuss-name" name="name" placeholder="Юрий Осадчук">
+                        </div>
+                        <button type="submit" class="btn btn-secondary">Обсудить проект</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!--  ЭТАПЫ  -->
+        <section class="stages">
+            <div class="stages__container">
+                <h2 class="section-title">Этапы разработки приложения</h2>
+
+                <div class="stages__list">
+                    <article class="stage-card" data-number="1">
+                        <div class="stage-card__header">
+                            <img src="assets/icons/etapi/analys.png" alt="" class="stage-card__icon">
+                            <h3 class="stage-card__title">Аналитика</h3>
+                        </div>
+                        <p class="stage-card__desc">Пишем техническое задание для разработки с учетом бизнес-процессов и технологий заказчика, а также потребностей пользователей.</p>
+                    </article>
+
+                    <article class="stage-card" data-number="2">
+                        <div class="stage-card__header">
+                            <img src="assets/icons/etapi/design.png" alt="" class="stage-card__icon">
+                            <h3 class="stage-card__title">Дизайн</h3>
+                        </div>
+                        <p class="stage-card__desc">Адаптируем фирменный стиль заказчика под гайдлайны платформ. Рисуем удобные и понятные интерфейсы.</p>
+                    </article>
+
+                    <article class="stage-card" data-number="3">
+                        <div class="stage-card__header">
+                            <img src="assets/icons/etapi/dev.png" alt="" class="stage-card__icon">
+                            <h3 class="stage-card__title">Разработка</h3>
+                        </div>
+                        <p class="stage-card__desc">Создаем расширяемую архитектуру, пишем чистый и стабильный код. Интегрируемся с технологиями заказчика.</p>
+                    </article>
+
+                    <article class="stage-card" data-number="4">
+                        <div class="stage-card__header">
+                            <img src="assets/icons/etapi/test.png" alt="" class="stage-card__icon">
+                            <h3 class="stage-card__title">Тестирование</h3>
+                        </div>
+                        <p class="stage-card__desc">Проводим функциональное тестирование и исправляем баги. Адаптируем приложение под разные разрешения экранов.</p>
+                    </article>
+
+                    <article class="stage-card" data-number="5">
+                        <div class="stage-card__header">
+                            <img src="assets/icons/etapi/launch.png" alt="" class="stage-card__icon">
+                            <h3 class="stage-card__title">Запуск</h3>
+                        </div>
+                        <p class="stage-card__desc">Оформляем страницу приложения и публикуем его в магазинах App Store и Google Play.</p>
+                    </article>
+
+                    <article class="stage-card" data-number="6">
+                        <div class="stage-card__header">
+                            <img src="assets/icons/etapi/support.png" alt="" class="stage-card__icon">
+                            <h3 class="stage-card__title">Поддержка</h3>
+                        </div>
+                        <p class="stage-card__desc">Следим за стабильностью работы, обновляем приложение под новые устройства и версии iOS и Android.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!--  КОМАНДА  -->
+        <section class="team" id="media">
+            <div class="team__container">
+                <div class="team__header">
+                    <h2 class="section-title">Наша команда</h2>
+                    <p class="section-subtitle">Thousand — это digital-продакшн полного цикла с собственной продуктовой аналитикой, дизайном, веб- и мобильной разработкой.</p>
+                </div>
+
+                <div class="team__stats">
+                    <div class="stat">
+                        <span class="stat__number">28</span>
+                        <span class="stat__label">специалистов в штате</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number">+100</span>
+                        <span class="stat__label">проектов</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number">7 лет</span>
+                        <span class="stat__label">в сфере IT</span>
+                    </div>
+                </div>
+
+                <p class="team__desc">Все необходимые специалисты — от дизайнера до тестировщика — есть в нашем штате. Мы нанимаем лучших специалистов на рынке. Это дорого, но оно того стоит.</p>
+
+                <div class="team__media">
+                    <div class="team__image-wrapper">
+                        <img src="assets/icons/team/team.png" alt="Наша команда" class="team__photo">
+                        <button class="play-btn" aria-label="Смотреть видео о команде">
+                            <img src="assets/icons/team/play.png" alt="">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        <!--  КНИГА  -->
+        <section class="book">
+            <div class="book__container">
+                <h2 class="book__title">Получите книгу бесплатно, оставив свои контакты</h2>
+
+                <div class="book__form-wrapper">
+                    <form action="#" class="contact-form">
+                        <div class="form-group">
+                            <label for="book-phone">Номер телефона</label>
+                            <input type="tel" id="book-phone" name="phone" placeholder="+7 (999) 123-45-67">
+                        </div>
+                        <div class="form-group">
+                            <label for="book-name">Ваше имя</label>
+                            <input type="text" id="book-name" name="name" placeholder="Юрий Осадчук">
+                        </div>
+                        <div class="form-group">
+                            <label for="book-email">Email</label>
+                            <input type="email" id="book-email" name="email" placeholder="iurosadchuk@gmail.com">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Отправить книгу на почту</button>
+                    </form>
+                </div>
+
+                <div class="book__image">
+                    <img src="assets/icons/book/book.png" alt="Обложка книги">
+                </div>
+            </div>
+        </section>
+
+        <!--  FAQ  -->
+        <section class="faq" id="faq">
+            <div class="faq__container">
+                <h2 class="section-title">FAQ</h2>
+
+                <div class="faq__grid">
+                    <div class="faq__col">
+                        <details class="faq-item">
+                            <summary class="faq-item__question">Сколько стоит разработка мобильного приложения?</summary>
+                            <div class="faq-item__answer">
+                                <p>Стоимость рассчитывается индивидуально в зависимости от сложности функционала, дизайна и платформ.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary class="faq-item__question">Предоставляете ли вы гарантию на мобильное приложение?</summary>
+                            <div class="faq-item__answer">
+                                <p>Да, мы обеспечиваем полную техническую и гарантийную поддержку после релиза приложения.</p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq__col faq__col--priority">
+                        <details class="faq-item" open>
+                            <summary class="faq-item__question">Сколько времени займет разработка?</summary>
+                            <div class="faq-item__answer">
+                                <p>Сроки разработки напрямую зависят от требований к мобильному приложению, особенностей компании и пожеланий заказчика.</p>
+                                <p>Среднее время разработки от старта до готового приложения:</p>
+                                <p>Средние проекты — до 3 месяцев.<br>Крупные проекты — около 4–6 месяцев.</p>
+                                <p>Чтобы получить более точную оценку сроков, необходимо определить главную задачу приложения, продумать его логику и функциональность.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary class="faq-item__question">Я не хочу раскрывать идею заранее, гарантируете ли вы конфиденциальность?</summary>
+                            <div class="faq-item__answer">
+                                <p>Мы подписываем соглашение о неразглашении (NDA) до начала обсуждения деталей вашего проекта.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!--  ПОДВАЛ  -->
+    <footer class="footer" id="contacts">
+        <div class="footer__logo">
+            <img src="assets/icons/it-website-footer.png" alt="IT WEBSITE">
+        </div>
+
+        <div class="footer__contacts">
+            <div class="footer-contact-item">
+                <span class="footer-contact-label">
+                    <img src="assets/icons/footer/smartphone.png" alt="" class="footer-icon">
+                    <span>Контактный телефон</span>
+                </span>
+                <a href="tel:+79991234567" class="footer-contact-value">+7 (999) 123-45-67</a>
+            </div>
+
+            <div class="footer-contact-item">
+                <span class="footer-contact-label">
+                    <img src="assets/icons/footer/mail.png" alt="" class="footer-icon">
+                    <span>Почта</span>
+                </span>
+                <a href="mailto:iurosadchuk@gmail.com" class="footer-contact-value">iurosadchuk@gmail.com</a>
+            </div>
+
+            <div class="footer-contact-item">
+                <span class="footer-contact-label">
+                    <img src="assets/icons/footer/address.png" alt="" class="footer-icon">
+                    <span>Адрес</span>
+                </span>
+                <span class="footer-contact-value">г. Тюмень, ул. Республики, д. 10</span>
+            </div>
+
+            <div class="footer-contact-item">
+                <span class="footer-contact-label">
+                    <img src="assets/icons/footer/request.png" alt="" class="footer-icon">
+                    <span>Оставить заявку</span>
+                </span>
+                <a href="#hero" class="footer-contact-value">Оставить заявку</a>
+            </div>
+        </div>
+
+        <p class="footer__copyright">Работаем по всему миру</p>
+    </footer>
+
+</body>
+</html>
