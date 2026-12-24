@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <title>Контакты — OSADCHUK IT</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/styles/style.css">   
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="assets/img/dayo.png" alt="Логотип OSADCHUK IT" width="100" height="100">
+        </a>
+
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a>Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="title-h2">Связаться с нами</h2>
+        <p class="text">Звоните нам в любое удобное время</p>
+        <img src="assets/img/dayo.png" alt="Телефон" width="50" height="50">
+
+        <h4 class="title-h4">Адрес</h4>
+        <p class="text">г. Тюмень</p>
+
+        <h4 class="title-h4">Телефоны</h4>
+        <ul>
+            <li><a href="tel:+79991234567">+7 (999) 123-45-67</a></li>
+            <li><a href="tel:+79997654321">+7 (999) 765-43-21</a></li>
+        </ul>
+
+        <h4 class="title-h4">Онлайн-сервисы</h4>
+        <ul>
+            <li><a href="https://osadchuk-it.ru">osadchuk-it.ru</a></li>
+            <li><a href="mailto:iurosadchuk@gmail.com">iurosadchuk@gmail.com</a></li>
+        </ul>
+
+        <p class="text">г. Тюмень, ул. Республики, д. 10, +7 (999) 123-45-67.</p>
+
+        <h4 class="title-h4">Отправить сообщение</h4>
+        <!-- Метод post используется потому что данные личные и не должны храниться в url -->
+        <form class="form-bg" action="" method="post">
+            <label for="fullname">Ваше имя</label><br>
+            <input class="form-inputtext" type="text" id="fullname" name="fullname" size="30" placeholder="Юрий Осадчук"><br>
+
+            <label for="email">Электронная почта</label><br>
+            <input class="form-inputtext" type="email" id="email" name="email" size="30" placeholder="iurosadchuk@gmail.com"><br>
+
+            <label for="message">Сообщение</label><br>
+            <textarea class="form-inputtext" id="message" name="message" cols="20" rows="5" placeholder="Ваше сообщение"></textarea><br>
+
+            <button class="form-button" type="submit">Отправить</button>
+        </form>
+    </main>
+
+    <footer>
+        <h3 class="title-h3">Подвал сайта</h3>
+        <p class="text">Подвал сайта нужен для быстрой навигации, контактов и связи с поддержкой.</p>
+
+        <hr>
+
+        <ul>
+            <li>Связь с нами</li>
+            <li><a href="tel:+79991234567">+7 (999) 123-45-67</a></li>
+            <li><a href="mailto:iurosadchuk@gmail.com">iurosadchuk@gmail.com</a></li>
+        </ul>
+
+        <p class="text">© 2026 Все права защищены</p>
+    </footer>
+
+</body>
+</html>
