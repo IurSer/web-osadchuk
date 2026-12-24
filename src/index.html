@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OSADCHUK IT — Разработка мобильных приложений и веб-сервисов</title>
+    <link rel="stylesheet" href="assets/styles/landing.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header class="header">
+        <a href="#" class="header__logo">
+            <img src="assets/img/dayo.png" alt="OSADCHUK IT">
+        </a>
+
+        <nav class="header__nav">
+            <ul class="nav-list">
+                <li class="nav-list__item"><a href="#services">Услуги</a></li>
+                <li class="nav-list__item"><a href="#cases">Проекты</a></li>
+                <li class="nav-list__item"><a href="#faq">Вопросы</a></li>
+                <li class="nav-list__item"><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+
+        <div class="header__contacts">
+            <a href="tel:+79991234567" class="contact-item">
+                <img src="assets/icons/phone.png" alt="Телефон" class="contact-icon">
+                <span>+7 (999) 123-45-67</span>
+            </a>
+            <a href="tel:+79997654321" class="contact-item">
+                <span>+7 (999) 765-43-21</span>
+            </a>
+            <a href="mailto:info@osadchuk-it.ru" class="contact-item">
+                <img src="assets/icons/mail.png" alt="Почта" class="contact-icon">
+                <span>info@osadchuk-it.ru</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="hero">
+            <div class="hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        Разработка <span class="text-blue">мобильных приложений</span> и <span class="text-blue">веб-сервисов</span> любой сложности
+                    </h1>
+                    <p class="hero__text">Мы создаем мобильные приложения для iOS и Android, которые переносят ваш бизнес в смартфоны ваших клиентов.</p>
+
+                    <div class="hero__form-wrapper">
+                        <h3 class="form-title">Оставьте контакты, и мы перезвоним вам в течение 30 минут</h3>
+                        <form action="#" class="contact-form">
+                            <div class="form-group">
+                                <label for="hero-phone">Номер телефона</label>
+                                <input type="tel" id="hero-phone" name="phone" placeholder="+7 (999) 123-45-67">
+                            </div>
+                            <div class="form-group">
+                                <label for="hero-name">Ваше имя</label>
+                                <input type="text" id="hero-name" name="name" placeholder="Юрий Осадчук">
+                            </div>
+                            <button type="submit" class="btn btn-primary">Получить <br> консультацию</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <hr>
+
+        <!--  УСЛУГИ  -->
+        <section class="services" id="services">
+            <div class="services__info">
+                <h2 class="section-title">Полный цикл разработки</h2>
+                <p class="section-subtitle">Используем проверенные технологии</p>
+
+                <div class="services__categories">
+                    <article class="services__category">
+                        <h3>Веб-разработка</h3>
+                        <p class="services-text">
+                            PHP / JavaScript / Node.JS<br>
+                            Web Socket / Socket.io<br>
+                            Vue.js / Nuxt / MySQL<br>
+                            Laravel / GO lang / Python
+                        </p>
+                    </article>
+
+                    <article class="services__category">
+                        <h3>Мобильная разработка</h3>
+                        <p class="services-text">
+                            Swift (iOS) / Alamofire / Firebase<br>
+                            Kotlin / Android / Room<br>
+                            Coroutine / RxJava
+                        </p>
+                    </article>
+                </div>
+            </div>
+
+            <div class="services__links">
+                <ul class="services-nav">
+                    <li><a href="#">iOS разработка</a></li>
+                    <li><a href="#">Android разработка</a></li>
+                    <li><a href="#">Веб-разработка</a></li>
+                    <li><a href="#">UI/UX дизайн</a></li>
+                    <li><a href="#">Тестирование</a></li>
+                    <li><a href="#">Запуск проекта</a></li>
+                    <li><a href="#">IT-консалтинг</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <hr>
+
+        <!--  ОТРАСЛИ  -->
+        <section class="industries">
+            <h2 class="section-title">Разработали более 100 проектов в 15 отраслях</h2>
+
+            <div class="industries__tags">
+                <ul class="tags-list">
+                    <li class="tag">Социальные сети</li>
+                    <li class="tag">Фитнес и спорт</li>
+                    <li class="tag">Банки и финансы</li>
+                    <li class="tag">Строительство</li>
+                    <li class="tag">Игровые проекты</li>
+                    <li class="tag">Образование</li>
+                    <li class="tag">Авто и транспорт</li>
+                    <li class="tag">Медицина и здоровье</li>
+                    <li class="tag">Рестораны и доставка еды</li>
+                    <li class="tag">Маркетплейсы</li>
+                    <li class="tag">AR-технологии</li>
+                    <li class="tag">Медиа и сериалы</li>
+                    <li class="tag">Стартапы</li>
+                    <li class="tag">Культура</li>
+                    <li class="tag">Онлайн-курсы</li>
+                </ul>
+            </div>
+        </section>
+
+        <hr>
+
+        <!--  КЕЙСЫ  -->
+        <section class="cases" id="cases">
+            <h2 class="section-title">Проекты, которыми мы гордимся</h2>
+            <p class="section-subtitle">Наша студия разработки искренне гордится клиентами, с которыми мы работаем. Мы строим долгосрочное партнерство.</p>
+
+            <nav class="cases__tabs">
+                <ul class="tabs-list">
+                    <li class="tab-item">I-teka</li>
+                    <li class="tab-item">Dauletten</li>
+                    <li class="tab-item">Guru Bosch</li>
+                    <li class="tab-item">Santo</li>
+                    <li class="tab-item">Home Credit Bank</li>
+                    <li class="tab-item">BI Partners</li>
+                    <li class="tab-item">Europharma</li>
+                </ul>
+
+                <a href="#" class="btn btn-primary">Смотреть еще 100 проектов</a>    
+            </nav>
+
+            <article class="case-card">
+                <div class="case-card__info">
+                    <h3 class="case-card__title">I-teka</h3>
+                    <p class="case-card__desc">Приложение предназначено для поиска лекарств по наличию в аптеках города. Во время карантина сервис помог тысячам людей быстро находить нужные препараты.</p>
+                    <p class="case-card__services">Бизнес-аналитика / iOS / Android / QA / UI/UX Дизайн</p>
+
+                    <ul class="case-card__features">
+                        <li>СНГ</li>
+                        <li>Медицина</li>
+                    </ul>
+
+                    <div class="case-card__stats">
+                        <div class="stat">
+                            <span class="stat__number">400%</span>
+                            <span class="stat__label">Рост аудитории</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number">+ 200 000</span>
+                            <span class="stat__label">Активных пользователей</span>
+                        </div>
+                    </div>
+
+                    <div class="case-card__links">
+                        <a href="#" class="store-link">App Store</a>
+                        <a href="#" class="store-link">Google Play</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+        <hr>
+
+        <!--  ОБСУДИТЬ ПРОЕКТ  -->
+        <section class="discuss">
+            <div class="discuss__text">
+                <h2 class="discuss__title">Давайте обсудим ваш проект</h2>
+                <p class="discuss__desc">Поможем рассчитать стоимость, сроки разработки и выбрать оптимальную архитектуру приложения</p>
+            </div>
+
+            <div class="discuss__form">
+                <form action="#" class="contact-form contact-form--white">
+                    <div class="form-group">
+                        <label for="discuss-phone">Номер телефона</label>
+                        <input type="tel" id="discuss-phone" name="phone" placeholder="+7 (999) 123-45-67">
+                    </div>
+                    <div class="form-group">
+                        <label for="discuss-name">Ваше имя</label>
+                        <input type="text" id="discuss-name" name="name" placeholder="Юрий Осадчук">
+                    </div>
+                    <button type="submit" class="btn btn-secondary">Обсудить проект</button>
+                </form>
+            </div>
+        </section>
+
+        <hr>
+
+        <!--  ЭТАПЫ  -->
+        <section class="stages">
+            <h2 class="section-title">Этапы разработки приложения</h2>
+
+            <div class="stages__grid">
+                <article class="stage-card">
+                    <h3>Аналитика</h3>
+                    <p>Пишем техническое задание с учетом бизнес-процессов заказчика и потребностей конечных пользователей.</p>
+                </article>
+                <article class="stage-card">
+                    <h3>Дизайн</h3>
+                    <p>Адаптируем фирменный стиль компании под гайдлайны платформ. Проектируем удобные и понятные интерфейсы.</p>
+                </article>
+                <article class="stage-card">
+                    <h3>Разработка</h3>
+                    <p>Создаем масштабируемую архитектуру, пишем чистый и стабильный код, интегрируем внешние сервисы.</p>
+                </article>
+                <article class="stage-card">
+                    <h3>Тестирование</h3>
+                    <p>Проводим функциональное тестирование, исправляем ошибки и адаптируем приложение под разные экраны.</p>
+                </article>
+                <article class="stage-card">
+                    <h3>Запуск</h3>
+                    <p>Оформляем страницу приложения и публикуем его в магазинах App Store и Google Play.</p>
+                </article>
+                <article class="stage-card">
+                    <h3>Поддержка</h3>
+                    <p>Следим за стабильностью работы, обновляем его под новые устройства и версии iOS и Android.</p>
+                </article>
+            </div>
+        </section>
+
+        <hr>
+
+        <!--  КОМАНДА  -->
+        <section class="team">
+            <div class="team__content">
+                <h2 class="section-title">Наша команда</h2>
+                <p class="section-subtitle">Osadchuk IT — студия полного цикла с собственной продуктовой аналитикой, дизайном, веб- и мобильной разработкой.</p>
+
+                <div class="team__stats">
+                    <div class="stat">
+                        <span class="stat__number">28</span>
+                        <span class="stat__label">специалистов в штате</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number">+100</span>
+                        <span class="stat__label">реализованных проектов</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number">7 лет</span>
+                        <span class="stat__label">в сфере IT</span>
+                    </div>
+                </div>
+
+                <p class="team__desc">Все необходимые специалисты — от проектировщика интерфейсов до тестировщика — работают в нашей команде.</p>
+            </div>
+
+            <div class="team__image">
+                <img src="assets/img/contacts_bg.jpg" alt="Фото команды" width="600">
+            </div>
+        </section>
+
+        <hr>
+
+        <!--  КНИГА  -->
+        <section class="book">
+            <div class="book__content">
+                <h2 class="book__title">Получите бесплатную книгу по запуску IT-продукта, оставив контакты</h2>
+
+                <form action="#" class="contact-form contact-form--white">
+                    <div class="form-group">
+                        <label for="book-phone">Номер телефона</label>
+                        <input type="tel" id="book-phone" name="phone" placeholder="+7 (999) 123-45-67">
+                    </div>
+                    <div class="form-group">
+                        <label for="book-name">Ваше имя</label>
+                        <input type="text" id="book-name" name="name" placeholder="Юрий Осадчук">
+                    </div>
+                    <div class="form-group">
+                        <label for="book-email">Email</label>
+                        <input type="email" id="book-email" name="email" placeholder="info@osadchuk-it.ru">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Отправить книгу на почту</button>
+                </form>
+            </div>
+
+            <div class="book__image">
+                <img src="assets/img/dayo.png" alt="Обложка книги" width="300">
+            </div>
+        </section>
+
+        <hr>
+
+        <!--  FAQ  -->
+        <section class="faq" id="faq">
+            <h2 class="section-title">Часто задаваемые вопросы</h2>
+
+            <div class="faq__list">
+
+                <details class="faq-item">
+                    <summary class="faq-item__question">Сколько стоит разработка мобильного приложения?</summary>
+                    <p class="faq-item__answer">Стоимость рассчитывается индивидуально после составления технического задания.</p>
+                </details>
+
+                <!-- ОТКРЫТ ПО ДЕФОЛТУ! -->
+                <details class="faq-item" open> 
+                    <summary class="faq-item__question">Сколько времени занимает разработка?</summary>
+                    <div class="faq-item__answer">
+                        <p>Сроки разработки напрямую зависят от требований к мобильному приложению, особенностей компании, а также пожеланий заказчика.</p>
+                        <p>
+                            Среднее время разработки от старта до готового приложения:<br>
+                            Средние проекты — до <strong>3 месяцев</strong>.<br>
+                            Крупные проекты — около <strong>4–6 месяцев</strong>.<br>
+                            Чтобы получить более точную оценку сроков, необходимо определить главную задачу приложения, продумать его логику и функциональность.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-item__question">Предоставляете ли вы гарантию на мобильное приложение?</summary>
+                    <p class="faq-item__answer">Да, мы предоставляем гарантийную поддержку и исправление ошибок после релиза.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-item__question">Я не хочу раскрывать идею заранее, гарантируете ли вы конфиденциальность?</summary>
+                    <p class="faq-item__answer">Да, перед обсуждением проекта мы подписываем соглашение о неразглашении (NDA).</p>
+                </details>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!--  ПОДВАЛ  -->
+    <footer class="footer" id="contacts">
+        <div class="footer__logo">
+            <img src="assets/img/dayo.png" alt="OSADCHUK IT">
+        </div>
+
+        <div class="footer__contacts">
+            <div class="footer-contact-item">
+                <span class="footer-contact-label">Контактный телефон</span>
+                <a href="tel:+79991234567" class="footer-contact-value">+7 (999) 123-45-67</a>
+            </div>
+            <div class="footer-contact-item">
+                <span class="footer-contact-label">Почта</span>
+                <a href="mailto:info@osadchuk-it.ru" class="footer-contact-value">info@osadchuk-it.ru</a>
+            </div>
+            <div class="footer-contact-item">
+                <span class="footer-contact-label">Адрес</span>
+                <span class="footer-contact-value">г. Тюмень, ул. Республики, д. 10</span>
+            </div>
+            <div class="footer-contact-item">
+                <span class="footer-contact-label">Оставить заявку</span>
+                <a href="#hero" class="footer-contact-value">Оставить заявку</a>
+            </div>
+        </div>
+
+        <p class="footer__copyright">Работаем по всему миру © 2026</p>
+    </footer>
+
+</body>
+</html>
