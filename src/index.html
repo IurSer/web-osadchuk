@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT WEBSITE</title>
+    <link rel="stylesheet" href="/src/assets/styles/scss/landing.css">
+</head>
+<body>
+
+    <header class="header">
+        <button class="header__burger">
+            <img src="assets/icons/menu.webp" alt="Меню">
+        </button>
+
+        <a href="#" class="header__logo">
+            <img src="assets/icons/it-website.png" alt="IT WEBSITE">
+        </a>
+
+        <nav class="header__nav">
+            <ul class="nav-list">
+                <li class="nav-list__item"><a href="#services">Services</a></li>
+                <li class="nav-list__item"><a href="#media">Media</a></li>
+                <li class="nav-list__item"><a href="#cases">Cases</a></li>
+                <li class="nav-list__item"><a href="#faq">FAQ</a></li>
+                <li class="nav-list__item"><a href="#contacts">Contacts</a></li>
+            </ul>
+        </nav>
+
+        <div class="header__contacts">
+            <a href="tel:+79991234567" class="contact-item contact-phone">
+                <img src="assets/icons/phone.png" alt="Телефон" class="contact-icon">
+                <span>+7 (999) 123-45-67</span>
+            </a>
+            <a href="tel:+79997654321" class="contact-item contact-phone">
+                <span>+7 (999) 765-43-21</span>
+            </a>
+            <a href="mailto:iurosadchuk@gmail.com" class="contact-item contact-email">
+                <img src="assets/icons/mail.png" alt="Почта" class="contact-icon">
+                <span>iurosadchuk@gmail.com</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="hero">
+            <div class="hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        Development of <span class="text-blue">mobile applications</span> and <span class="text-blue">web services</span> of any complexity
+                    </h1>
+                    <p class="hero__text">We create mobile applications for iOS, Android that transfer your business to mobile applications of your customers' devices.</p>
+
+                    <div class="hero__form-wrapper">
+                        <h3 class="form-title">Leave your contacts and we will call you back within 30 minutes</h3>
+                        <form action="#" class="contact-form">
+                            <div class="form-group">
+                                <label for="hero-phone">Phone number</label>
+                                <input type="tel" id="hero-phone" name="phone" placeholder="+7 (999) 123-45-67">
+                            </div>
+                            <div class="form-group">
+                                <label for="hero-name">Full name</label>
+                                <input type="text" id="hero-name" name="name" placeholder="Юрий Осадчук">
+                            </div>
+                            <button type="submit" class="btn btn-primary">Get consultation</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="hero__phones">
+                    <div class="hero__phones-col">
+                        <div class="hero__phones-track track-up">
+                            <div class="track-group">
+                                <img src="assets/img/screenshot1.jpg" class="phone" alt="">
+                                <img src="assets/img/screenshot3.jpg" class="phone" alt="">
+                                <img src="assets/img/screenshot5.jpg" class="phone" alt="">
+                            </div>
+                            <div class="track-group">
+                                <img src="assets/img/screenshot1.jpg" class="phone" alt="">
+                                <img src="assets/img/screenshot3.jpg" class="phone" alt="">
+                                <img src="assets/img/screenshot5.jpg" class="phone" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero__phones-col">
+                        <div class="hero__phones-track track-down">
+                            <div class="track-group">
+                                <img src="assets/img/screenshot2.jpg" class="phone" alt="">
+                                <img src="assets/img/screenshot4.jpg" class="phone" alt="">
+                                <img src="assets/img/screenshot6.jpg" class="phone" alt="">
+                            </div>
+                            <div class="track-group">
+                                <img src="assets/img/screenshot2.jpg" class="phone" alt="">
+                                <img src="assets/img/screenshot4.jpg" class="phone" alt="">
+                                <img src="assets/img/screenshot6.jpg" class="phone" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="services" id="services">
+            <div class="services__info">
+                <h2 class="section-title">Full development cycle</h2>
+                <p class="section-subtitle">We use proven technologies</p>
+
+                <div class="services__categories">
+                    <article class="services__category">
+                        <h3>Web</h3>
+                        <p class="services-text">
+                            PHP <span>/</span> JavaScript <span>/</span> Node.JS <span>/</span> Web Socket <span>/</span> Socket.io <span>/</span> Vue.js <span>/</span>
+                            Nuxt <span>/</span> MySQL <span>/</span> Laravel <span>/</span> GO lang <span>/</span> Python
+                        </p>
+                    </article>
+
+                    <article class="services__category">
+                        <h3>Mobile</h3>
+                        <p class="services-text">
+                            Swift <span>/</span> Kotlin <span>/</span> Alamofire <span>/</span> Firebase <span>/</span> CoreData <span>/</span> Room <span>/</span> Realm <span>/</span>
+                            Coroutine <span>/</span> RxJava <span>/</span> RxSwift <span>/</span> Unit Test <span>/</span> Navigation
+                        </p>
+                    </article>
+                </div>
+            </div>
+
+            <div class="services__links">
+                <ul class="services-nav">
+                    <li><a href="#">iOS development</a></li>
+                    <li><a href="#">Android development</a></li>
+                    <li><a href="#">Web development</a></li>
+                    <li><a href="#">UI/UX design</a></li>
+                    <li><a href="#">Testing</a></li>
+                    <li><a href="#">Launch</a></li>
+                    <li><a href="#">IT consulting</a></li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="footer__logo">
+            <img src="assets/icons/it-website-footer.png" alt="IT WEBSITE">
+        </div>
+
+        <div class="footer__contacts">
+            <div class="footer-contact-item">
+                <span class="footer-contact-label">Contact nums</span>
+                <a href="tel:+79991234567" class="footer-contact-value">+7 (999) 123-45-67</a>
+            </div>
+            <div class="footer-contact-item">
+                <span class="footer-contact-label">Post</span>
+                <a href="mailto:iurosadchuk@gmail.com" class="footer-contact-value">iurosadchuk@gmail.com</a>
+            </div>
+            <div class="footer-contact-item">
+                <span class="footer-contact-label">Address</span>
+                <span class="footer-contact-value">City city, street st. 90</span>
+            </div>
+            <div class="footer-contact-item">
+                <span class="footer-contact-label">Leave a request</span>
+                <a href="#hero" class="footer-contact-value">Leave a request</a>
+            </div>
+        </div>
+
+        <p class="footer__copyright">We work throughout world</p>
+    </footer>
+
+</body>
+</html>
